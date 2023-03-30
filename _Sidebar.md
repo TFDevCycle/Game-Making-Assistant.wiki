@@ -1,3 +1,4 @@
-[compile](https://github.com/TFDevCycle/Game-Making-Assistant/wiki/compile.py)
-[compile](https://github.com/TFDevCycle/Game-Making-Assistant/wiki/compile.py)
-[compile](https://github.com/TFDevCycle/Game-Making-Assistant/wiki/compile.py)
+- [Compile](https://github.com/TFDevCycle/Game-Making-Assistant/wiki/compile.py)
+- [Main](https://github.com/TFDevCycle/Game-Making-Assistant/wiki/main.py)
+- [Splitter](https://github.com/TFDevCycle/Game-Making-Assistant/wiki/splitter.py)
+- [ToDo](https://github.com/TFDevCycle/Game-Making-Assistant/wiki/todo.py)
