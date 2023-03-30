@@ -1,6 +1,9 @@
 # main
 
+## imports
+
 import tkinter as tk
+
 ## Program
 
 Represents a program that can be launched from the application.
@@ -9,6 +12,7 @@ Attributes:
     name (str): The name of the program.
     category (str): The category the program belongs to.
     path (str): The path to the program executable.
+
 ## ProgramFrame
 
 A GUI frame that displays a list of available programs and allows the user to launch them.
